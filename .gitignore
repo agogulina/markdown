@@ -1,0 +1,21 @@
+# данные и результаты выгрузок
+*.parquet
+*.csv
+*.tmp
+data/
+results/
+duckdb_tmp/
+*_log.txt
+# документы с цифрами по сети
+*.docx
+*.pptx
+# служебное
+.venv/
+venv/
+.idea/
+__pycache__/
+.pytest_cache/
+.DS_Store
+results_*/
+log_stage1.txt
+*.zip
